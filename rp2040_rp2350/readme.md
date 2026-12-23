@@ -2,12 +2,14 @@
 
 - **1** Acquire an RP2040 ***with Type A host***. You can get one from aliexpress or adafruit directly, or any other market.
 - Again, ***with Type A host***. One without would be useless. [Example of what the correct board looks like](https://core-electronics.com.au/adafruit-feather-rp2040-with-usb-type-a-host.html) [Example of what to search for](https://www.aliexpress.us/w/wholesale-rp2040-type-a-host.html?g=y&SearchText=rp2040+type+a+host)
+- An RP2350 works too, again ***with Type A host***. The Waveshare RP2350-USB-A is the one to get. [Example of what the correct board looks like](https://www.waveshare.com/rp2350-usb-a.htm) [Example of what to search for](https://www.aliexpress.us/w/wholesale-rp2350-usb-a.html)
 
 
-- **2** Flash the firmware (this is the new V6 firmware)
+- **2** Flash the firmware
 	- Hold BOOT button on the rp
 	- While holding BOOT, tap RESET, then release BOOT
 	- RPI-RP2 drive appears, drag [the V6 firmware, V6_Zelesis_6.3.0.uf2](https://pub-cce7b574c2964e9292e6176948724eee.r2.dev/firmware/V6_Zelesis_6.3.0.uf2) onto it
+	- **RP2350 instead?** The drive is called RP2350, drag [the RP2350 firmware, V7_Zelesis_RP2350_7.1.0.uf2](https://pub-cce7b574c2964e9292e6176948724eee.r2.dev/firmware/V7_Zelesis_RP2350_7.1.0.uf2) onto it instead. The two files are not interchangeable.
 	- Board reboots.
 	- Coming from V5? Same steps, just flash V6 over it. Nothing to uninstall.
 
@@ -44,7 +46,6 @@
 - **The mouse does not work after about 30 seconds**: open a ticket.
 - **Something is still wrong?** Open a ticket and tell us which mouse you use. We will send you a small diagnostic tool that shows what the board sees, which is how we sort out mouse compatibility problems.
 - **A mouse that does not work right through the board**: open a ticket and say which mouse it is, then run the diagnostic tool we send you. V6 has been tested with gaming mice, cheap low speed office mice and a 2.4 GHz wireless receiver, and mouse software like Logitech G HUB keeps working through the board.
-- **RP2350 boards**: V6 is RP2040 only for now. The RP2350 firmware in the [rp2350_firmware](https://gitlab.com/zenham/HID_Arduino/-/tree/master/rp2040_rp2350/rp2350_firmware) folder is the older V4.
 
 
 Previous firmware, if V6 doesn't work for your mouse (please open a ticket so we can fix it):\
